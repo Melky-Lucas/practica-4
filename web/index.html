@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Recetas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Catálogo de Recetas</h1>
+    <button id="logoutBtn" class="btn btn-secondary hidden" type="button">Cerrar sesión</button>
+  </header>
+
+  <main class="container">
+    <!-- Vista de Login -->
+    <section id="loginSection" class="card">
+      <h2>Iniciar sesión</h2>
+      <p class="hint">Demo: <strong>admin@recetas.com</strong> / <strong>Admin123!</strong></p>
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label for="loginEmail">Correo</label>
+          <input id="loginEmail" name="email" type="email" maxlength="80" required />
+        </div>
+        <div class="field">
+          <label for="loginPassword">Contraseña</label>
+          <input id="loginPassword" name="password" type="password" maxlength="50" required />
+        </div>
+        <p id="loginError" class="error-msg" role="alert"></p>
+        <button id="loginSubmitBtn" class="btn btn-primary" type="submit">Entrar</button>
+      </form>
+    </section>
+
+    <!-- Vista Principal del Catálogo -->
+    <section id="catalogSection" class="hidden">
+      <div class="toolbar card">
+        <div class="field inline-field">
+          <label for="searchInput">Buscar receta</label>
+          <input id="searchInput" type="text" maxlength="80" placeholder="Ej. Pasta, Pollo..." />
+        </div>
+        <button id="clearSearchBtn" class="btn btn-secondary" type="button">Limpiar</button>
+      </div>
+
+      <!-- Formulario Crear / Editar -->
+      <section class="card">
+        <h2 id="formTitle">Nueva receta</h2>
+        <form id="recipeForm" novalidate>
+          <input id="recipeId" type="hidden" />
+          <div class="field">
+            <label for="recipeTitle">Título (3 a 80 caracteres)</label>
+            <input id="recipeTitle" name="title" type="text" maxlength="80" required />
+          </div>
+          <div class="field">
+            <label for="recipeIngredients">Ingredientes (mín. 5 caracteres)</label>
+            <textarea id="recipeIngredients" name="ingredients" rows="3" maxlength="300" required></textarea>
+          </div>
+          <div class="field">
+            <label for="recipeSteps">Preparación (mín. 5 caracteres)</label>
+            <textarea id="recipeSteps" name="steps" rows="3" maxlength="500" required></textarea>
+          </div>
+          <p id="recipeError" class="error-msg" role="alert"></p>
+          <div class="actions">
+            <button id="saveRecipeBtn" class="btn btn-primary" type="submit">Guardar receta</button>
+            <button id="cancelEditBtn" class="btn btn-secondary hidden" type="button">Cancelar</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Listado de Recetas -->
+      <section class="card">
+        <h2>Recetas disponibles</h2>
+        <p id="emptyState" class="empty-msg hidden">No se encontraron recetas.</p>
+        <div id="recipesList" class="recipes-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
