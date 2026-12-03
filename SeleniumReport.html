@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Reporte de Pruebas Selenium</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f8fafc; color: #0f172a; }
+    .summary { display: flex; gap: 16px; margin-bottom: 20px; }
+    .box { background: #fff; padding: 14px 18px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+    table { width: 100%; border-collapse: collapse; background: #fff; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: left; vertical-align: top; font-size: 14px; }
+    th { background: #1e293b; color: #fff; }
+    tr.pass td:nth-child(4) { color: #15803d; }
+    tr.fail td:nth-child(4) { color: #b91c1c; }
+    img { width: 160px; height: auto; border-radius: 4px; border: 1px solid #cbd5e1; }
+  </style>
+</head>
+<body>
+  <h1>Reporte de Ejecución - Selenium WebDriver</h1>
+  <p>Generado: 2026-12-02 22:48:11</p>
+  <div class="summary">
+    <div class="box">Total: <strong>15</strong></div>
+    <div class="box">Exitosas: <strong>15</strong></div>
+    <div class="box">Fallidas: <strong>0</strong></div>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>HU</th>
+        <th>Escenario</th>
+        <th>Tipo</th>
+        <th>Estado</th>
+        <th>Detalle</th>
+        <th>Captura</th>
+      </tr>
+    </thead>
+    <tbody>
+          <tr class="pass">
+      <td>HU-01</td>
+      <td>LoginPasswordLimite50Chars</td>
+      <td>Prueba de l&#237;mites</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/01_LoginPasswordLimite50Chars.png" target="_blank"><img src="screenshots/01_LoginPasswordLimite50Chars.png" alt="LoginPasswordLimite50Chars" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-04</td>
+      <td>EditarRecetaExistente</td>
+      <td>Camino feliz</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/02_EditarRecetaExistente.png" target="_blank"><img src="screenshots/02_EditarRecetaExistente.png" alt="EditarRecetaExistente" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-01</td>
+      <td>LoginCredencialesInvalidas</td>
+      <td>Prueba negativa</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/03_LoginCredencialesInvalidas.png" target="_blank"><img src="screenshots/03_LoginCredencialesInvalidas.png" alt="LoginCredencialesInvalidas" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-05</td>
+      <td>EliminarSinSesionActiva</td>
+      <td>Prueba negativa</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/04_EliminarSinSesionActiva.png" target="_blank"><img src="screenshots/04_EliminarSinSesionActiva.png" alt="EliminarSinSesionActiva" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-03</td>
+      <td>BuscarTextoLimite80Chars</td>
+      <td>Prueba de l&#237;mites</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/05_BuscarTextoLimite80Chars.png" target="_blank"><img src="screenshots/05_BuscarTextoLimite80Chars.png" alt="BuscarTextoLimite80Chars" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-05</td>
+      <td>EliminarHastaDejarListaVacia</td>
+      <td>Prueba de l&#237;mites</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/06_EliminarHastaDejarListaVacia.png" target="_blank"><img src="screenshots/06_EliminarHastaDejarListaVacia.png" alt="EliminarHastaDejarListaVacia" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-01</td>
+      <td>LoginCredencialesValidas</td>
+      <td>Camino feliz</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/07_LoginCredencialesValidas.png" target="_blank"><img src="screenshots/07_LoginCredencialesValidas.png" alt="LoginCredencialesValidas" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-02</td>
+      <td>CrearRecetaTituloLimite80Chars</td>
+      <td>Prueba de l&#237;mites</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/08_CrearRecetaTituloLimite80Chars.png" target="_blank"><img src="screenshots/08_CrearRecetaTituloLimite80Chars.png" alt="CrearRecetaTituloLimite80Chars" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-02</td>
+      <td>CrearRecetaValida</td>
+      <td>Camino feliz</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/09_CrearRecetaValida.png" target="_blank"><img src="screenshots/09_CrearRecetaValida.png" alt="CrearRecetaValida" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-02</td>
+      <td>CrearRecetaCamposVacios</td>
+      <td>Prueba negativa</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/10_CrearRecetaCamposVacios.png" target="_blank"><img src="screenshots/10_CrearRecetaCamposVacios.png" alt="CrearRecetaCamposVacios" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-03</td>
+      <td>BuscarRecetaExistente</td>
+      <td>Camino feliz</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/11_BuscarRecetaExistente.png" target="_blank"><img src="screenshots/11_BuscarRecetaExistente.png" alt="BuscarRecetaExistente" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-03</td>
+      <td>BuscarRecetaSinCoincidencias</td>
+      <td>Prueba negativa</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/12_BuscarRecetaSinCoincidencias.png" target="_blank"><img src="screenshots/12_BuscarRecetaSinCoincidencias.png" alt="BuscarRecetaSinCoincidencias" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-05</td>
+      <td>EliminarRecetaExistente</td>
+      <td>Camino feliz</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/13_EliminarRecetaExistente.png" target="_blank"><img src="screenshots/13_EliminarRecetaExistente.png" alt="EliminarRecetaExistente" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-04</td>
+      <td>EditarRecetaDejandoTituloVacio</td>
+      <td>Prueba negativa</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/14_EditarRecetaDejandoTituloVacio.png" target="_blank"><img src="screenshots/14_EditarRecetaDejandoTituloVacio.png" alt="EditarRecetaDejandoTituloVacio" /></a></td>
+    </tr>
+    <tr class="pass">
+      <td>HU-04</td>
+      <td>EditarRecetaTituloMinimo3Chars</td>
+      <td>Prueba de l&#237;mites</td>
+      <td><strong>PASSED</strong></td>
+      <td>Escenario completado correctamente.</td>
+      <td><a href="screenshots/15_EditarRecetaTituloMinimo3Chars.png" target="_blank"><img src="screenshots/15_EditarRecetaTituloMinimo3Chars.png" alt="EditarRecetaTituloMinimo3Chars" /></a></td>
+    </tr>
+
+    </tbody>
+  </table>
+</body>
+</html>
